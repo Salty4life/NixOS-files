@@ -11,6 +11,11 @@
 
     home.packages = with pkgs; [
       protonmail-desktop
+      proton-vpn
+      proton-vpn-cli
+      proton-pass
+      proton-pass-cli
+      proton-authenticator
     ];
   };
 }
